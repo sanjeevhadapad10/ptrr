@@ -1,0 +1,2 @@
+# ptrr
+to calculate ptr
